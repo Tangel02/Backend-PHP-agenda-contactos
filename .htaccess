@@ -1,0 +1,4 @@
+# Habilitar CORS básico y métodos adicionales si es necesario
+Header set Access-Control-Allow-Origin "*"
+Header set Access-Control-Allow-Headers "Content-Type, Authorization"
+Header set Access-Control-Allow-Methods "GET, POST, PUT, DELETE, OPTIONS"
